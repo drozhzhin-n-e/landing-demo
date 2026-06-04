@@ -3,8 +3,8 @@ self.__BUILD_MANIFEST = {
     "afterFiles": [],
     "beforeFiles": [
       {
-        "source": "/landing-demo//_next/:path+",
-        "destination": "/landing-demo/_next/:path+"
+        "source": "//_next/:path+",
+        "destination": "/_next/:path+"
       }
     ],
     "fallback": []
